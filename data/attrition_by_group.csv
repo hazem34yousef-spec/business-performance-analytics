@@ -1,0 +1,68 @@
+dimension,group_value,employees,leavers,attrition_rate_pct
+department,Human Resources,63,12,19.047619047619047
+department,Research & Development,961,133,13.839750260145681
+department,Sales,446,92,20.62780269058296
+job_role,Healthcare Representative,131,9,6.870229007633588
+job_role,Human Resources,52,12,23.076923076923077
+job_role,Laboratory Technician,259,62,23.93822393822394
+job_role,Manager,102,5,4.901960784313726
+job_role,Manufacturing Director,145,10,6.896551724137931
+job_role,Research Director,80,2,2.5
+job_role,Research Scientist,292,47,16.095890410958905
+job_role,Sales Executive,326,57,17.484662576687114
+job_role,Sales Representative,83,33,39.75903614457831
+job_level,1,543,143,26.335174953959484
+job_level,2,534,52,9.737827715355806
+job_level,3,218,32,14.678899082568808
+job_level,4,106,5,4.716981132075472
+job_level,5,69,5,7.246376811594203
+over_time,No,1054,110,10.436432637571158
+over_time,Yes,416,127,30.528846153846157
+marital_status,Divorced,327,33,10.091743119266056
+marital_status,Married,673,84,12.481426448736999
+marital_status,Single,470,120,25.53191489361702
+business_travel,Non-Travel,150,12,8.0
+business_travel,Travel_Frequently,277,69,24.90974729241877
+business_travel,Travel_Rarely,1043,156,14.956855225311601
+gender,Female,588,87,14.795918367346939
+gender,Male,882,150,17.006802721088434
+education_field,Human Resources,27,7,25.925925925925924
+education_field,Life Sciences,606,89,14.686468646864686
+education_field,Marketing,159,35,22.0125786163522
+education_field,Medical,464,63,13.577586206896552
+education_field,Other,82,11,13.414634146341465
+education_field,Technical Degree,132,32,24.242424242424242
+age_group,18-25,123,44,35.77235772357724
+age_group,26-35,606,116,19.141914191419144
+age_group,36-45,468,43,9.18803418803419
+age_group,46-55,226,26,11.504424778761061
+age_group,56+,47,8,17.02127659574468
+tenure_group,0-1 years,215,75,34.883720930232556
+tenure_group,2-3 years,255,47,18.43137254901961
+tenure_group,4-5 years,306,40,13.071895424836603
+tenure_group,6-10 years,448,55,12.276785714285714
+tenure_group,11+ years,246,20,8.130081300813007
+income_band,Q1 (lowest),369,108,29.268292682926827
+income_band,Q2,366,52,14.207650273224044
+income_band,Q3,367,39,10.626702997275205
+income_band,Q4 (highest),368,38,10.326086956521738
+promo_group,Promoted this year,581,110,18.9328743545611
+promo_group,1-2 years ago,516,76,14.728682170542637
+promo_group,3-5 years ago,158,16,10.126582278481013
+promo_group,6+ years ago,215,35,16.27906976744186
+distance_group,1-5,632,87,13.765822784810128
+distance_group,6-10,394,57,14.467005076142131
+distance_group,11-20,240,48,20.0
+distance_group,21+,204,45,22.058823529411764
+job_satisfaction,1,289,66,22.837370242214533
+job_satisfaction,2,280,46,16.428571428571427
+job_satisfaction,3,442,73,16.515837104072396
+job_satisfaction,4,459,52,11.328976034858387
+work_life_balance,1,80,25,31.25
+work_life_balance,2,344,58,16.86046511627907
+work_life_balance,3,893,127,14.221724524076148
+work_life_balance,4,153,27,17.647058823529413
+environment_satisfaction,1,284,72,25.352112676056336
+environment_satisfaction,2,287,43,14.982578397212542
+environment_satisfaction,3,453,62,13.686534216335541
+environment_satisfaction,4,446,60,13.452914798206278
